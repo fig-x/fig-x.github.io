@@ -95,7 +95,7 @@ class Publication extends Component {
                                 <div className='row paper-box'>
 
 
-                                    {!pub.separator && <div className='col-lg-4'><img className="img-thumbnail" src={pub.thumbnail} ></img></div>}
+                                    {!pub.separator && <div className='col-lg-4'><img className="img-thumbnail" src={pub.thumbnail} ></img>{pub.ai_image && <p className='ai-image-note'>{typeof pub.ai_image === 'string' ? pub.ai_image : 'AI-generated image'}</p>}</div>}
                                     {!pub.separator && <div className='col-lg-8 paper-body'>
                                         <h5 className='paper-title'>{pub.title} </h5>
                                         <p className='paper-people' dangerouslySetInnerHTML={{ __html: pub.people }} />  

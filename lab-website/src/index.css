@@ -754,6 +754,18 @@ nav {
   box-shadow: var(--shadow-md);
 }
 
+.ai-image-note {
+  font-size: 0.55rem;
+  color: #999;
+  margin-top: 0;
+  margin-bottom: -1rem;
+  padding: 2px 6px;
+  font-style: normal;
+  position: relative;
+  text-align: right;
+  pointer-events: none;
+}
+
 
 /* ——— People ——— */
 
