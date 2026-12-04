@@ -1316,6 +1316,35 @@ nav {
   color: var(--text);
 }
 
+.flyer-inner ol {
+  padding-left: 1.3rem;
+  margin: 0 0 1rem 0;
+}
+
+.flyer-inner ol li {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin-bottom: 0;
+  padding-left: 0.25rem;
+}
+
+.flyer-inner ol li::marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.flyer-notes-intro {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--accent-bg);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
 .flyer:hover {
   box-shadow: var(--shadow-md);
 }

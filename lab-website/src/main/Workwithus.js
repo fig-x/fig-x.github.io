@@ -154,21 +154,24 @@ class Workwithus extends Component {
                                    <p>
                                    We connect <b>computational models</b>—AI, machine learning, and probabilistic forecasts—with users in domains like <b>education, healthcare, policymaking, and politics</b>. We are particularly interested in  <b>human-AI co-creation, human-AI decision-making, human-AI interaction,  and uncertainty visualization</b> (alphabetically).
                                     </p>
+            
                                     <p>
-                                    We welcome applicants with degrees in computer science and related disciplines.
-                                    Our focus is on HCI and Visualization, so applicants primarily interested in AI/ML/NLP may not find the best fit here.
+                                        We welcome applicants with degrees in computer science and related disciplines. The application deadline for Fall 2027 is <b><NormalA href="https://www.cs.umd.edu/grad/apply" text="December 4, 2026" /></b>. 
+                                        {/* UMD CS students who maintain good standing are typically funded throughout */}
+                                        {/* their Ph.D. program via teaching assistantships (TA), research assistantships (RA), or fellowships. */}
+                                          <></>
                                     </p>
                                     <p>
-                                        The application deadline for fall27 is <b><NormalA href="https://www.cs.umd.edu/grad/apply" text="December 4, 2026" /></b>.
-                                        UMD CS utilizes an admission committee for reviewing applications.
-                                        Make sure to mention Fumeng as the faculty of interest when you apply.
-                                        Additionally,  UMD CS students who maintain good standing are typically funded throughout
-                                        their Ph.D. program via teaching assistantships (TA), research assistantships (RA), or fellowships.
+                                        I receive hundreds of inquiries each year. Here are a few tips and answers to common questions.
                                     </p>
-                                    <p>
-                                      <b>About emails</b>: While I welcome emails from prospective students, please be mindful that I receive hundreds of similar inquiries every year.
-                                      A single, short email with clear objectives is usually sufficient. I appreciate persistence, but sometimes no answer is an answer.
-                                    </p>
+                                    <ol>
+                                        <li><b>Recruitment.</b> Unless this page says otherwise, I'm considering new PhD students. The specific backgrounds and research interests I'm looking for may vary from year to year.</li>
+                                        <li><b>Research fit.</b> Our lab focuses on human–computer interaction (HCI) and visualization. If your primary goal is to develop AI, ML, NLP, or computer vision methods and publish at venues such as ACL, NeurIPS, or CVPR, a lab specializing in those areas may be a better fit.</li>
+                                        <li><b>Spring admission.</b> Per school policy, only internal applicants are eligible for spring PhD admission.</li>
+                                        <li><b>Pre-application meetings.</b> I don't hold meetings with prospective students before they apply.</li>
+                                        <li><b>Email inquiries.</b> Keep your email short and your questions specific. A sentence or two about your background and how it connects to one of the research directions above is enough. You don't need to write a paragraph about a paper of mine.</li>
+                                        <li><b>Follow-ups.</b> One brief follow-up is fine. If you still haven't heard back after that, please leave it there.</li>
+                                    </ol>
                                 </div>
                             </div>
                         </div>
