@@ -100,7 +100,7 @@ class Workwithus extends Component {
                         <Navigator activeItem='workwithus-nav' showlogo={true}/>
                     </div>
                 </div>
-                                <div className="container">
+                                <div id="swag" className="container">
                     <div className='swag-header'>
                         <div className='header-span'>Lab Swags</div>
                         <div className='swag-controls'>
@@ -136,7 +136,7 @@ class Workwithus extends Component {
                     </div>
                 )}
 
-                <div className="container">
+                <div id="join" className="container">
                     <div className="row">
                         <div className='padding-top' />
                         <div className='header-span'>The <InternalA href="./people#theseaweeds" text="Seaweeds"/> &#x1f422; want  more friends...</div>
@@ -148,8 +148,8 @@ class Workwithus extends Component {
                         </p>
                         <div className='padding-top' />
                         <div className='col-lg-6'>
-                            <div className='flyer'>
-                                <h2 className='research-title'>Prospective Ph.D. students </h2>
+                            <div id="phd" className='flyer'>
+                                <h2 className='research-title'>Prospective Ph.D. students</h2>
                                 <div className='flyer-inner'>
                                    <p>
                                    We connect <b>computational models</b>—AI, machine learning, and probabilistic forecasts—with users in domains like <b>education, healthcare, policymaking, and politics</b>. We are particularly interested in  <b>human-AI co-creation, human-AI decision-making, human-AI interaction,  and uncertainty visualization</b> (alphabetically).
@@ -177,8 +177,8 @@ class Workwithus extends Component {
                         </div>
 
                         <div className='col-lg-6'>
-                            <div className='flyer'>
-                                <h2 className='research-title'>Existing Masters' or undergraduate students </h2>
+                            <div id="masters" className='flyer'>
+                                <h2 className='research-title'>Existing Masters' or undergraduate students</h2>
                                 <div className='flyer-inner'>
                                     <p> If you are a current Master's or undergraduate student at UMD,
                                         please <b><NormalA href="https://forms.gle/3kGiWskRw4zoau5EA" text="fill out this interest form" /></b> and mention your project interests.
@@ -186,15 +186,15 @@ class Workwithus extends Component {
                                     </p>
                                 </div>
                             </div>
-                            <div className='flyer'>
+                            <div id="postdoc" className='flyer'>
                                 <h2 className='research-title'>Prospective postdoctoral scholars</h2>
                                 <div className='flyer-inner'>
                                     <p> If you have your own funding or are interested in co-applying for fundings, please directly contact Fumeng.
                                         Otherwise, we only consider candidates who have previously collaborated with us.</p>
                                 </div>
                             </div>
-                            <div className='flyer'>
-                                <h2 className='research-title'>Other opportunities </h2>
+                            <div id="other" className='flyer'>
+                                <h2 className='research-title'>Other opportunities</h2>
                                 <div className='flyer-inner'>
                                     <p> We welcome both on-campus and external collaborations. If interested, please reach out directly via emails.
                                         We are also open to hosting summer or visiting students. </p>
